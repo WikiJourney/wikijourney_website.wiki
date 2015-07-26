@@ -8,3 +8,7 @@ This repository hosts the source code of two different parts of the website :
 * The API, which is contacted by the page map.php of the website, but also by the WikiJourney's App for Android
 
 You can find the repository of the WikiJourney Android App [here](https://github.com/WikiJourney/wikijourney_app).
+
+Table of contents : 
+* [API's Documentation](https://github.com/WikiJourney/wikijourney_website/wiki/API)
+* [Website : How does it works ?](https://github.com/WikiJourney/wikijourney_website/wiki/Website-:-How-does-it-works-%3F)
