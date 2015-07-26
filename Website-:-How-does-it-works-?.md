@@ -41,7 +41,7 @@ If there are WikiVoyage guides in the WikiJourney API return, we display it. It'
 
 # Translation system
 ## Languages Files
-All text of the website is stored in php files, which are included on the loading of the page. For instance, if the user's language is french, then the file charged is fr.php. 
+All text of the website is stored in php files, which are included on the loading of the page. For instance, if the user's language is french, then the file loaded is fr.php. 
 All languages files have the same structure, with same defines, who are linked to text on the html pages. So, it's easy to translate the site in an other language : just make a copy of en.php for instance, replace all english content with your language, change its name, and commit it.
 
 _Note : Sometimes, we add some functions. So we add more reference in the language file. If for example developers can't speak russian or italian, they will write in english. Please come back often to see if the language file you created contains new references._
