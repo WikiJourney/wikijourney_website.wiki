@@ -44,7 +44,9 @@ If there are WikiVoyage guides in the WikiJourney API return, we display it. It'
 All text of the website is stored in php files, which are included on the loading of the page. For instance, if the user's language is french, then the file charged is fr.php. 
 All languages files have the same structure, with same defines, who are linked to text on the html pages. So, it's easy to translate the site in an other language : just make a copy of en.php for instance, replace all english content with your language, change its name, and commit it.
 
-_Note : Sometimes, we add some functions. So we add more reference in the language file. If for example developpers can't speak russian or italian, they will write in english. Please come back often to see if the language file you created contains new references._
+_Note : Sometimes, we add some functions. So we add more reference in the language file. If for example developers can't speak russian or italian, they will write in english. Please come back often to see if the language file you created contains new references._
+
+_Note 2 : For the moment, developer team is only composed of French people. English is not our native language, but we are trying to write all the documentation and comments in english in order to be understood by the community. If you speak english better than us (and I'm sure you do), you can improve and correct the english translation. Thank you very much !_
 
 ## Switching between languages
 The code for this is in include/haut.php. It's full secured, that's mean he's waiting for some languages only. Once you created a new language page, please add it on haut.php page. Add it also on action.php. Thanks !
