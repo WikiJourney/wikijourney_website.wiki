@@ -1,6 +1,6 @@
 # Introduction
 
-If you want to contribute to our project, maybe you want some informations on how the system works. Normally, the files are well structured and well commented. If you find some files which are not, please contact us !
+If you want to contribute to our project, maybe you want some information on how the system works. Normally, the files are well structured and well commented. If you find some files which are not, please contact us !
 
 # The map system
 
@@ -14,11 +14,11 @@ The heart of our system ! :wink:
 
 ### Getting the GPS coordinates
 If the user used geolocation around him, coordinates are in the POST datas. Of course, we check it to verify the navigator supports geolocation and to be sure we can go further in the code. If not, the user is redirected to index.php.
-If the user chose to find POI around a special destination, we extracts GPS coordinates of this location thanks to OpenStreetMaps nominatim system. Please refer to the source code for further information.
+If the user chose to find POI around a special destination, we extract GPS coordinates of this location thanks to OpenStreetMaps nominatim system. Please refer to the source code for further information.
 
 ### Find POI and WikiVoyage guides around
 
-This is simple : the website contacts WikiJourney API. The input is typically GPS coordinates, the range and the number maximum of POI. It also send the current language of the Website, to only have datas corresponding to the user's language.
+This is simple : the website contacts WikiJourney API. The input is typically GPS coordinates, the range and the number maximum of POI. It also sends the current language of the Website, to only have datas corresponding to the user's language.
 Once the JSON is decoded and error are checked, it's sent to the JS script.
 
 ### Display the map
