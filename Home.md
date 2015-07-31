@@ -12,3 +12,4 @@ You can find the repository of the WikiJourney Android App [here](https://github
 Table of contents : 
 * [API's Documentation](https://github.com/WikiJourney/wikijourney_website/wiki/API)
 * [Website : How does it works ?](https://github.com/WikiJourney/wikijourney_website/wiki/Website-:-How-does-it-works-%3F)
+* [API : How does it works ?](https://github.com/WikiJourney/wikijourney_website/wiki/API-:-How-does-it-works-%3F)
