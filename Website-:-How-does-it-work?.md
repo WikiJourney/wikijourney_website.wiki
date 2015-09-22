@@ -34,19 +34,19 @@ The cart is basically a JS array, and its display is refreshed every time an ope
 * Clearing POI lists
 
 ### Exporting POI list
-26-07-2015: When the "Export" button is clicked, the array is sent in the json format to another page. For the moment, it does absolutely nothing, but it's ready.
+26-07-2015: When the "Export" button is clicked, the array is sent in the JSON format to another page. For the moment, it does absolutely nothing, but it's ready.
 
 ### WikiVoyage integration
 If there are WikiVoyage guides in the WikiJourney API return, we display them. It's as simple as that.
 
 # Translation system
 ## Languages Files
-All of the website's text is stored in php files, which are included upon the page load. For instance, if the user's language is french, then the file loaded is fr.php. 
-All languages files have the same structure, with same constant names, who are linked to text on the html pages. So, it's easy to translate the site in an other language: you just make a copy of en.php then replace all english content with your language, change its name, and commit it.
+All of the website's text is stored in PHP files, which are included upon the page load. For instance, if the user's language is french, then the file loaded is fr.php. 
+All languages files have the same structure, with same constant names, who are linked to text on the HTML pages. So, it's easy to translate the site in an other language: you just make a copy of en.php then replace all English content with your language, change its name, and commit it.
 
-_Note: We sometimes add functions. More references are thus needed in the language file. If developers can't speak (for instance) Russian or Italian, they will add those references in english. Please come back often to see if the language file you created contains new references._
+_Note: We sometimes add functions. More references are thus needed in the language file. If developers can't speak (for instance) Russian or Italian, they will add those references in English. Please come back often to see if the language file you created contains new references._
 
-_Note 2: You can improve and correct the English translation of all documentation and comments if you think it is inadequate. We use english to be understood by the community; however our developper team does not count any native English speaker and we may make spelling mistakes._
+_Note 2: You can improve and correct the English translation of all documentation and comments if you think it is inadequate. We use English to be understood by the community; however our developer team does not count any native English speaker and we may make spelling mistakes._
 
 ## Switching between languages
 The code is in include/haut.php. It is fully secured - that means it can only change to languages mentioned in the code. Once you've created a new language page, please add a link on haut.php page, and also on action.php. Thanks!
