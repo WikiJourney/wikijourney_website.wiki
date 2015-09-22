@@ -27,11 +27,11 @@ Idem, we use file_get_contents to contact API. First, we use one from wmflabs to
 * Title of the POI
 * Coordinates
 * Link to Wikipedia's page
-* Type name and id (for example for a cimetery it will return "cimetery" and "39614"). It's very useful to put different markers when we display the map.
-So we have an array containing those informations for each POI.
+* Type name and id (for example for a cemetery it will return "cemetery" and "39614"). It's very useful to put different markers when we display the map.
+So we have an array containing those information for each POI.
 For more details, please refer to the source code.
 
-## Error gestion
+## Error management
 For each step, each network call, there is an error detection. If their is an error, the value of err_check.value in the JSON return will be true, and the reason of the error could be found in err_check.err_msg.
 
 
