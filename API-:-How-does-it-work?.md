@@ -1,3 +1,6 @@
+Last update : 28/10/2015
+Version : Beta 1.0
+
 # Introduction
 
 WikiJourney is based on two systems: a website, and a mobile application. Both use data from Wikidata and WikiVoyage, not exactly in the same way, but they are making the same requests to those websites. That's why we took the decision to separate the part that's making requests to Wikidata's and Wikivoyage's API, and to put it in our own API.
