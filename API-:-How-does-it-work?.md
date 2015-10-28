@@ -31,7 +31,9 @@ First off, we use the API from wmflabs to find POI around the user, using the fi
 * Link to Wikipedia's page
 * Link to page's thumbnail
 * Type name and id (for example, a cemetery will return "cemetery" and "39614"). Those are very useful to create and display markers on the map.
+
 In the end, we have an array containing those information for each POI.
+
 For more details, please refer to the source code.
 
 ## Error management
