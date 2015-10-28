@@ -3,9 +3,9 @@
 
 
 
-This repository hosts the source code of two different parts of the website : 
+This repository hosts the source code of two different parts of our system: 
 * The website itself, with the map integration
-* The API, which is contacted by the page map.php of the website, but also by the WikiJourney's App for Android
+* The API, which is contacted by the map.php page of our website, but also by WikiJourney's App for Android
 
 You can find the repository of the WikiJourney Android App [here](https://github.com/WikiJourney/wikijourney_app).
 
