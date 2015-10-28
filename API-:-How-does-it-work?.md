@@ -4,9 +4,8 @@ WikiJourney is based on two systems: a website, and a mobile application. Both u
 
 So, the application and the website send requests to a unique API, which contacts Wikidata and WikiVoyage, find informations, check errors, and make a beautiful JSON object which can be sent back.
 
-Our API is used by our mobile application and our website, but can also be used by anyone who wants to create a solution like us. For the moment (31/07/2015), no token is needed to access the API, but maybe in a future version.
+Our API is used by our mobile application and our website, but can also be used by anyone who wants to create a solution like us. For the moment (28/10/2015), no token is needed to access the API, but maybe in a future version.
 
-_Note: (31/07/2015) The API is still very slow. It could be explained by the fact that the server we are using is not very powerful, because we're still experimenting the system. As soon as we can, we will move WikiJourney to a new server. We're also planning to copy Wikidata archive on our own server, in order to make requests faster._
 
 #How does it work?
 ## First: decode GET query and get coordinates
@@ -22,11 +21,12 @@ We make the request to the API, using file_get_contents, then we decode the JSON
 * Link to thumbnail (if the option is enabled)
 
 ## Contacting WikiData API
-Idem, we use file_get_contents to contact API. First, we use one from wmflabs to find POI around, then we make several requests in order to find:
+First, we use the API from wmflabs to find POI around, using file_get_contents. Then we make several requests in the same time, using cURL. It allows us to make several calls in the same time, making the API faster. In the output, we have, for each POI: 
 * ID of the Point Of Interest
 * Title of the POI
 * Coordinates
 * Link to Wikipedia's page
+* Link to page's thumbnail
 * Type name and id (for example for a cemetery it will return "cemetery" and "39614"). It's very useful to put different markers when we display the map.
 So we have an array containing those information for each POI.
 For more details, please refer to the source code.
