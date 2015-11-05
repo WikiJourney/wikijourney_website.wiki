@@ -34,9 +34,9 @@ First off, we use the API from wmflabs to find POI around the user, using the fi
 
 In the end, we have an array containing those information for each POI.
 
-Since the Beta 1.1, a database stocking informations on POI has been implemented. Now, each time a POI is downloaded from Wikidata, it is noted in the database. The next time, information about this POI are directly collected from the database, making the system faster for places which are frequently visited. This work the same as a cache system, and POI are deleted every two weeks by a crontab in order to keep fresh informations.
+We have created a database to stock POI information for Beta 1.1. POI are now downloaded from Wikidata only if they aren't in the database: frequently visited places are thus faster to load. This system is similar to 'cache' information; POI are deleted every two weeks by a crontab in order to keep updated information.
 
-For people who wants to clone the code : the database is not necessary. If no database has been set up for caching POI's informations, the system will work the same usually, making requests to Wikidata without displaying any errors. It's just going to be a little slower.
+If you want to clone our code: the database is not necessary. The system can work without databases and without errors, simply making requests to Wikidata; but it will be slower.
 
 For more details, please refer to the source code.
 
