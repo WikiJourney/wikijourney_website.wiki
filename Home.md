@@ -1,4 +1,5 @@
-<img src="https://raw.githubusercontent.com/WikiJourney/wikijourney_website/master/images/design/wj_logos/logo.png" alt="Logo" width="400px" />
+<img src="https://raw.githubusercontent.com/WikiJourney/wikijourney_website/master/images/design/wj_logos/logo_small.png" alt="Logo" width="100px" />
+
 # WikiJourney's Website Wiki
 
 
