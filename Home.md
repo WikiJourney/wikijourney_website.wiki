@@ -1,4 +1,4 @@
-<img src="https://camo.githubusercontent.com/16e28b631ff9adf0ea20914125c64a806c915fa5/687474703a2f2f77696b696a6f75726e65796465762e616c77617973646174612e6e65742f696d616765732f64657369676e2f6c6f676f2e706e67" alt="Logo" width="400px" />
+<img src="https://raw.githubusercontent.com/WikiJourney/wikijourney_website/master/images/design/wj_logos/logo.png" alt="Logo" width="400px" />
 # WikiJourney's Website Wiki
 
 
